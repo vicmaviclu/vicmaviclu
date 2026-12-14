@@ -1,28 +1,52 @@
-## Hola, soy Víctor
+# Víctor Casalini
 
-Ingeniero Informático por la Universidad de Granada, con especialidad en Ingeniería del Software. Trabajo sobre todo en backend con Python y en aplicaciones móviles con React Native y Flutter.
+Ingeniero de software en Granada. Hago backend con Python y apps móviles con React Native y Flutter.
 
-Ahora mismo estoy desarrollando [Podio](https://mipodio.es), una app para encontrar competiciones deportivas, ver a cuáles van tus amigos y guardar cada resultado. Antes estuve de Software Engineering Intern en Constella Intelligence, con servicios en Python y FastAPI, pipelines de datos con Kafka y Airflow y pruebas con pytest.
+Estuve de Software Engineering Intern en Constella Intelligence, donde mantuve servicios con FastAPI, integré pipelines de datos con Kafka y Airflow y escribí pruebas con pytest. Ahora estoy terminando Podio, mi propia app.
 
-### Proyectos
+## Podio
 
-**[Podio](https://mipodio.es)** · React Native, TypeScript, Expo, Supabase\
-App de competiciones con 30 modalidades en 8 deportes: buscador en lista, mapa y calendario, amigos e historial de marcas. Lanzamiento próximamente.
+<a href="https://mipodio.es">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://mipodio.es/logo-oscuro.svg">
+    <img src="https://mipodio.es/logo-claro.svg" alt="Podio" height="60">
+  </picture>
+</a>
 
-**[RENTOYNOW](https://github.com/vicmaviclu/TFG-Rentoy)** · Flutter, Dart, Firebase\
-Mi Trabajo de Fin de Grado. El juego de cartas Rentoy, multijugador online en tiempo real, con salas por PIN y login con Google. [Probar el juego](https://rentoy-online.web.app/)
+App para encontrar tu próxima competición, ver a cuáles van tus amigos y guardar cada tiempo. Cubre 30 modalidades en 8 deportes, del 10K del barrio a un triatlón. Sale pronto en App Store y Google Play.
 
-**[Trading Engine](https://github.com/vicmaviclu/blofin-trading-bot)** · Python, asyncio, APIs REST\
-Servicio asíncrono que integra Telegram con la API del exchange BloFin, con gestión de riesgo y reconexión automática.
+<p>
+  <img src="https://mipodio.es/capturas/inicio.webp" alt="Pantalla de inicio de Podio" width="200">
+  &nbsp;
+  <img src="https://mipodio.es/capturas/explorar-resultados.webp" alt="Buscador de competiciones" width="200">
+  &nbsp;
+  <img src="https://mipodio.es/capturas/estadisticas.webp" alt="Estadísticas del usuario" width="200">
+</p>
 
-### Tecnologías
+React Native · TypeScript · Expo · Supabase · PostgreSQL · GitHub Actions · [mipodio.es](https://mipodio.es)
 
-**Lenguajes:** Python, TypeScript, JavaScript, Dart, Java, SQL\
-**Backend y datos:** FastAPI, APIs REST, Apache Kafka, Apache Airflow\
-**Frontend y móvil:** React, React Native, Expo, Flutter, Tailwind CSS\
-**Bases de datos:** PostgreSQL, MySQL, MongoDB, Firestore, Elasticsearch, OpenSearch\
-**Herramientas:** Docker, Git, GitHub Actions, pytest
+## RENTOYNOW
 
-### Contacto
+<a href="https://rentoy-online.web.app/">
+  <img src="https://raw.githubusercontent.com/vicmaviclu/TFG-Rentoy/main/assets/images/logo_rentoy.jpg" alt="RENTOYNOW" width="320">
+</a>
+
+Mi Trabajo de Fin de Grado: el Rentoy, un juego de cartas tradicional, convertido en multijugador online en tiempo real. Las partidas se juegan en salas a las que entras con un PIN, y el login es con Google.
+
+Flutter · Dart · Firebase · [Código](https://github.com/vicmaviclu/TFG-Rentoy) · [Jugar](https://rentoy-online.web.app/)
+
+## Trading Engine
+
+Servicio en Python que escucha señales en canales de Telegram y abre las órdenes en el exchange BloFin. Calcula el tamaño de cada posición según el riesgo, mueve el stop loss a medida que se alcanzan objetivos y se reconecta solo si se cae la red.
+
+Python · asyncio · Telethon · APIs REST · [Código](https://github.com/vicmaviclu/blofin-trading-bot)
+
+## Tecnologías
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,dart,java,fastapi,react,flutter,tailwind,postgres,mysql,mongodb,firebase,supabase,docker,git,githubactions&perline=9" alt="Python, TypeScript, JavaScript, Dart, Java, FastAPI, React, Flutter, Tailwind, PostgreSQL, MySQL, MongoDB, Firebase, Supabase, Docker, Git, GitHub Actions">
+
+También he trabajado con Apache Kafka, Apache Airflow, Elasticsearch, OpenSearch, pytest y Locust.
+
+## Contacto
 
 [LinkedIn](https://www.linkedin.com/in/v%C3%ADctor-casalini-gonz%C3%A1lez-a78b2a27a/) · vgcasalini@gmail.com
