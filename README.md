@@ -15,14 +15,6 @@ Estuve de Software Engineering Intern en Constella Intelligence, donde mantuve s
 
 App para encontrar tu próxima competición, ver a cuáles van tus amigos y guardar cada tiempo. Cubre 30 modalidades en 8 deportes, del 10K del barrio a un triatlón. Sale pronto en App Store y Google Play.
 
-<p>
-  <img src="https://mipodio.es/capturas/inicio.webp" alt="Pantalla de inicio de Podio" width="200">
-  &nbsp;
-  <img src="https://mipodio.es/capturas/explorar-resultados.webp" alt="Buscador de competiciones" width="200">
-  &nbsp;
-  <img src="https://mipodio.es/capturas/estadisticas.webp" alt="Estadísticas del usuario" width="200">
-</p>
-
 React Native · TypeScript · Expo · Supabase · PostgreSQL · GitHub Actions · [mipodio.es](https://mipodio.es)
 
 ## RENTOYNOW
@@ -43,9 +35,13 @@ Python · asyncio · Telethon · APIs REST · [Código](https://github.com/vicma
 
 ## Tecnologías
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,dart,java,fastapi,react,flutter,tailwind,postgres,mysql,mongodb,firebase,supabase,docker,git,githubactions&perline=9" alt="Python, TypeScript, JavaScript, Dart, Java, FastAPI, React, Flutter, Tailwind, PostgreSQL, MySQL, MongoDB, Firebase, Supabase, Docker, Git, GitHub Actions">
+<img src="https://skillicons.dev/icons?i=py,ts,js,dart,java,fastapi,react,flutter,tailwind,postgres,mysql,mongodb,firebase,supabase,docker,git,githubactions&perline=9" alt="Iconos de tecnologías">
 
-También he trabajado con Apache Kafka, Apache Airflow, Elasticsearch, OpenSearch, pytest y Locust.
+**Lenguajes:** Python, TypeScript, JavaScript, Dart, Java, SQL\
+**Backend y datos:** FastAPI, APIs REST, Apache Kafka, Apache Airflow\
+**Frontend y móvil:** React, React Native, Expo, Flutter, Tailwind CSS\
+**Bases de datos:** PostgreSQL, MySQL, MongoDB, Firestore, Supabase, Elasticsearch, OpenSearch\
+**Herramientas:** Docker, Git, GitHub Actions, pytest, Locust
 
 ## Contacto
 
