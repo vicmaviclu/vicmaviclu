@@ -49,7 +49,7 @@ Ingeniero de software · Backend con Python · Apps móviles con React Native y 
   <tr>
     <td width="150" align="center">
       <a href="https://github.com/vicmaviclu/blofin-trading-bot">
-        <img src="https://skillicons.dev/icons?i=py" alt="Python" width="56">
+        <img src="https://api.iconify.design/devicon/python.svg" alt="Python" width="56" height="56">
       </a>
     </td>
     <td>
@@ -62,12 +62,79 @@ Ingeniero de software · Backend con Python · Apps móviles con React Native y 
 
 ## Tecnologías
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,dart,java,fastapi,react,flutter,tailwind,postgres,mysql,mongodb,firebase,supabase,docker,git,githubactions&perline=9" alt="Iconos de tecnologías">
+### Lenguajes
 
 <table>
-  <tr><td><b>Lenguajes</b></td><td>Python, TypeScript, JavaScript, Dart, Java, SQL</td></tr>
-  <tr><td><b>Backend y datos</b></td><td>FastAPI, APIs REST, Apache Kafka, Apache Airflow</td></tr>
-  <tr><td><b>Frontend y móvil</b></td><td>React, React Native, Expo, Flutter, Tailwind CSS</td></tr>
-  <tr><td><b>Bases de datos</b></td><td>PostgreSQL, MySQL, MongoDB, Firestore, Supabase, Elasticsearch, OpenSearch</td></tr>
-  <tr><td><b>Herramientas</b></td><td>Docker, Git, GitHub Actions, pytest, Locust</td></tr>
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/python.svg" width="48" height="48" alt="Python"><br><sub>Python</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/typescript.svg" width="48" height="48" alt="TypeScript"><br><sub>TypeScript</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/javascript.svg" width="48" height="48" alt="JavaScript"><br><sub>JavaScript</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/dart.svg" width="48" height="48" alt="Dart"><br><sub>Dart</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/java.svg" width="48" height="48" alt="Java"><br><sub>Java</sub></td>
+    <td align="center" width="96">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/carbon/sql.svg?color=%23ffffff">
+        <img src="https://api.iconify.design/carbon/sql.svg?color=%2324292f" width="48" height="48" alt="SQL">
+      </picture><br><sub>SQL</sub>
+    </td>
+  </tr>
+</table>
+
+### Backend y datos
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/fastapi.svg" width="48" height="48" alt="FastAPI"><br><sub>FastAPI</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/openapi.svg" width="48" height="48" alt="APIs REST"><br><sub>APIs REST</sub></td>
+    <td align="center" width="96">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/apachekafka.svg?color=%23ffffff">
+        <img src="https://api.iconify.design/simple-icons/apachekafka.svg?color=%23231f20" width="48" height="48" alt="Apache Kafka">
+      </picture><br><sub>Apache Kafka</sub>
+    </td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/apacheairflow.svg" width="48" height="48" alt="Apache Airflow"><br><sub>Apache Airflow</sub></td>
+  </tr>
+</table>
+
+### Frontend y móvil
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/react.svg" width="48" height="48" alt="React"><br><sub>React</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/react.svg" width="48" height="48" alt="React Native"><br><sub>React Native</sub></td>
+    <td align="center" width="96">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/expo.svg?color=%23ffffff">
+        <img src="https://api.iconify.design/simple-icons/expo.svg?color=%23000020" width="48" height="48" alt="Expo">
+      </picture><br><sub>Expo</sub>
+    </td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/flutter.svg" width="48" height="48" alt="Flutter"><br><sub>Flutter</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/tailwindcss.svg" width="48" height="48" alt="Tailwind CSS"><br><sub>Tailwind CSS</sub></td>
+  </tr>
+</table>
+
+### Bases de datos
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/postgresql.svg" width="48" height="48" alt="PostgreSQL"><br><sub>PostgreSQL</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/mysql.svg" width="48" height="48" alt="MySQL"><br><sub>MySQL</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/mongodb.svg" width="48" height="48" alt="MongoDB"><br><sub>MongoDB</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/firebase.svg" width="48" height="48" alt="Firestore"><br><sub>Firestore</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/supabase.svg" width="48" height="48" alt="Supabase"><br><sub>Supabase</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/elasticsearch.svg" width="48" height="48" alt="Elasticsearch"><br><sub>Elasticsearch</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/logos/opensearch-icon.svg" width="48" height="48" alt="OpenSearch"><br><sub>OpenSearch</sub></td>
+  </tr>
+</table>
+
+### Herramientas
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/docker.svg" width="48" height="48" alt="Docker"><br><sub>Docker</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/git.svg" width="48" height="48" alt="Git"><br><sub>Git</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/githubactions.svg" width="48" height="48" alt="GitHub Actions"><br><sub>GitHub Actions</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/pytest.svg" width="48" height="48" alt="pytest"><br><sub>pytest</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/locust.svg?color=%234b9e4e" width="48" height="48" alt="Locust"><br><sub>Locust</sub></td>
+  </tr>
 </table>
