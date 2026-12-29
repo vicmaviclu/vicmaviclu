@@ -2,7 +2,7 @@
 
 # Víctor Casalini
 
-Ingeniero de software · Backend con Python · Apps móviles con React Native y Flutter
+Ingeniero de software · Backend con Python y Java · Apps móviles con React Native y Flutter
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/v%C3%ADctor-casalini-gonz%C3%A1lez-a78b2a27a/)
 [![Email](https://img.shields.io/badge/vgcasalini@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:vgcasalini@gmail.com)
@@ -67,10 +67,10 @@ Ingeniero de software · Backend con Python · Apps móviles con React Native y 
 <table>
   <tr>
     <td align="center" width="96"><img src="https://api.iconify.design/devicon/python.svg" width="48" height="48" alt="Python"><br><sub>Python</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/java.svg" width="48" height="48" alt="Java"><br><sub>Java</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/devicon/typescript.svg" width="48" height="48" alt="TypeScript"><br><sub>TypeScript</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/devicon/javascript.svg" width="48" height="48" alt="JavaScript"><br><sub>JavaScript</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/devicon/dart.svg" width="48" height="48" alt="Dart"><br><sub>Dart</sub></td>
-    <td align="center" width="96"><img src="https://api.iconify.design/devicon/java.svg" width="48" height="48" alt="Java"><br><sub>Java</sub></td>
     <td align="center" width="96">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/carbon/sql.svg?color=%23ffffff">
@@ -84,6 +84,8 @@ Ingeniero de software · Backend con Python · Apps móviles con React Native y 
 
 <table>
   <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/spring.svg" width="48" height="48" alt="Spring Boot"><br><sub>Spring Boot</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/hibernate.svg" width="48" height="48" alt="JPA / Hibernate"><br><sub>JPA / Hibernate</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/devicon/fastapi.svg" width="48" height="48" alt="FastAPI"><br><sub>FastAPI</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/devicon/openapi.svg" width="48" height="48" alt="APIs REST"><br><sub>APIs REST</sub></td>
     <td align="center" width="96">
@@ -100,6 +102,7 @@ Ingeniero de software · Backend con Python · Apps móviles con React Native y 
 
 <table>
   <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/angular.svg" width="48" height="48" alt="Angular"><br><sub>Angular</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/devicon/react.svg" width="48" height="48" alt="React"><br><sub>React</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/devicon/react.svg" width="48" height="48" alt="React Native"><br><sub>React Native</sub></td>
     <td align="center" width="96">
@@ -127,6 +130,22 @@ Ingeniero de software · Backend con Python · Apps móviles con React Native y 
   </tr>
 </table>
 
+### Testing
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/pytest.svg" width="48" height="48" alt="pytest"><br><sub>pytest</sub></td>
+    <td align="center" width="96"><img src="https://api.iconify.design/devicon/playwright.svg" width="48" height="48" alt="Playwright"><br><sub>Playwright</sub></td>
+    <td align="center" width="96">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/devicon-plain/karatelabs.svg?color=%23ffffff">
+        <img src="https://api.iconify.design/devicon-plain/karatelabs.svg?color=%23000000" width="48" height="48" alt="Karate">
+      </picture><br><sub>Karate</sub>
+    </td>
+    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/locust.svg?color=%234b9e4e" width="48" height="48" alt="Locust"><br><sub>Locust</sub></td>
+  </tr>
+</table>
+
 ### Herramientas
 
 <table>
@@ -134,7 +153,5 @@ Ingeniero de software · Backend con Python · Apps móviles con React Native y 
     <td align="center" width="96"><img src="https://api.iconify.design/devicon/docker.svg" width="48" height="48" alt="Docker"><br><sub>Docker</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/devicon/git.svg" width="48" height="48" alt="Git"><br><sub>Git</sub></td>
     <td align="center" width="96"><img src="https://api.iconify.design/devicon/githubactions.svg" width="48" height="48" alt="GitHub Actions"><br><sub>GitHub Actions</sub></td>
-    <td align="center" width="96"><img src="https://api.iconify.design/devicon/pytest.svg" width="48" height="48" alt="pytest"><br><sub>pytest</sub></td>
-    <td align="center" width="96"><img src="https://api.iconify.design/simple-icons/locust.svg?color=%234b9e4e" width="48" height="48" alt="Locust"><br><sub>Locust</sub></td>
   </tr>
 </table>
